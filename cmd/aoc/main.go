@@ -2,6 +2,8 @@ package main
 
 import (
 	_ "adgo/2025/day05"
+	_ "adgo/2026/day01"
+	_ "adgo/2026/day02"
 	"flag"
 	"fmt"
 	"os"
@@ -15,7 +17,7 @@ import (
 )
 
 func main() {
-	year := flag.Int("year", 2025, "year to run (0=last)")
+	year := flag.Int("year", 2026, "year to run (0=last)")
 	day := flag.Int("day", 0, "day to run (0=last)")
 	part := flag.Int("part", -1, "part to run (-1=last,0=both,1,2)")
 	test := flag.Bool("test", true, "use sample input if true, real input if false. This option is override by -input.")
